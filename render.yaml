@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: snowman-relay
+    runtime: python
+    plan: free
+    region: frankfurt
+    buildCommand: "true"
+    startCommand: "python3 relay_server.py"
+    healthCheckPath: /health
